@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Information Portal</title>
+<style>
+    body { background-color: #e6f2ff; font-family: Arial, sans-serif; margin: 20px; }
+    h1 { color: blue; text-align: center; }
+    .tagline { text-align: center; font-weight: bold; font-style: italic; color: purple; font-size: 20px; }
+    .paragraph { color: red; font-family: "Times New Roman", serif; font-size: 16px; }
+    .center { text-align: center; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid black; padding: 10px; text-align: center; }
+    th { background-color: lightblue; }
+    .roman { list-style-type: upper-roman; }
+    iframe { width: 32%; height: 150px; border: 2px solid black; }
+    form { background-color: white; padding: 20px; width: 350px; max-width: 90%; }
+    input, select, textarea { max-width: 100%; }
+</style>
+</head>
+<body>
+
+<h1>STUDENT INFORMATION PORTAL</h1>
+<p class="tagline">"Learn Today, Lead Tomorrow!"</p>
+
+<marquee direction="left" scrollamount="5">
+    Welcome to Student Information Portal! Explore, Learn and Grow!
+</marquee>
+<hr>
+
+<h2>Welcome to Our College</h2>
+<img src="https://placehold.co/350x200/87CEEB/000000?text=College+Campus"
+     width="350" height="200" alt="College Campus">
+
+<h2>Our Learning Environment</h2>
+<img src="https://placehold.co/800x300/90EE90/000000?text=Learning+Environment"
+     width="80%" height="40%" alt="Learning Environment">
+
+<p><a href="#registration">Go to Registration Form</a></p>
+
+<h2>About Our College</h2>
+<p class="paragraph">
+    <b>Education and Learning:</b>
+    Education plays an important role in everyone's life. Our college provides
+    quality education and helps students develop technical knowledge,
+    communication skills and practical experience. Students participate in
+    various activities, competitions, workshops and technical events. Our main
+    aim is to develop talented and responsible students who can contribute
+    positively to society.
+</p>
+
+<h2 class="center">Our Vision and Mission</h2>
+<p class="center">To provide quality education and build a better future.</p>
+<hr>
+
+<h2>Student Details</h2>
+<table>
+    <tr><th>Roll No.</th><th>Name</th><th>Department</th><th>Year</th><th>Percentage</th></tr>
+    <tr><td>1</td><td>Amit</td><td>IT</td><td>First</td><td>85%</td></tr>
+    <tr><td>2</td><td>Rahul</td><td>CS</td><td>Second</td><td>90%</td></tr>
+    <tr><td>3</td><td>Priya</td><td>IT</td><td>Third</td><td>88%</td></tr>
+    <tr><td>4</td><td>Neha</td><td>EXTC</td><td>First</td><td>82%</td></tr>
+    <tr><td>5</td><td>Rohan</td><td>IT</td><td>Second</td><td>91%</td></tr>
+    <tr><td>6</td><td>Simran</td><td>CS</td><td>Third</td><td>86%</td></tr>
+    <tr><td>7</td><td>Akash</td><td>MECH</td><td>First</td><td>80%</td></tr>
+    <tr><td>8</td><td>Pooja</td><td>IT</td><td>Second</td><td>89%</td></tr>
+    <tr><td>9</td><td>Vikas</td><td>CS</td><td>Third</td><td>87%</td></tr>
+    <tr><td>10</td><td>Anjali</td><td>EXTC</td><td>First</td><td>92%</td></tr>
+</table>
+<hr>
+
+<h2>Courses Offered (Ordered List)</h2>
+<ol type="I">
+    <li>Information Technology</li><li>Computer Engineering</li>
+    <li>Mechanical Engineering</li><li>Civil Engineering</li>
+    <li>Electronics Engineering</li><li>Artificial Intelligence</li>
+    <li>Data Science</li><li>Cyber Security</li>
+    <li>Electrical Engineering</li><li>Computer Science</li>
+</ol>
+
+<h2>College Facilities (Unordered List)</h2>
+<ul class="roman">
+    <li>Library</li><li>Computer Lab</li><li>Sports Ground</li>
+    <li>Auditorium</li><li>Cafeteria</li><li>Wi-Fi Facility</li>
+    <li>Parking</li><li>Gymnasium</li><li>Seminar Hall</li><li>Science Lab</li>
+</ul>
+
+<h2>Technical Terms (Definition List)</h2>
+<dl>
+    <dt>I. HTML</dt><dd>HTML is used to create web pages.</dd>
+    <dt>II. CSS</dt><dd>CSS is used to style web pages.</dd>
+    <dt>III. Java</dt><dd>Java is an object-oriented programming language.</dd>
+    <dt>IV. Python</dt><dd>Python is a high-level programming language.</dd>
+    <dt>V. Database</dt><dd>A database stores organized information.</dd>
+    <dt>VI. DBMS</dt><dd>DBMS manages databases.</dd>
+    <dt>VII. Internet</dt><dd>Internet connects computers worldwide.</dd>
+    <dt>VIII. Software</dt><dd>Software is a collection of programs.</dd>
+    <dt>IX. Hardware</dt><dd>Hardware refers to physical computer components.</dd>
+    <dt>X. Algorithm</dt><dd>An algorithm is a step-by-step procedure.</dd>
+</dl>
+<hr>
+
+<h2>Three Frames</h2>
+<iframe title="Frame 1" srcdoc="<h2>Frame 1</h2><p>Welcome to our college.</p>"></iframe>
+<iframe title="Frame 2" srcdoc="<h2>Frame 2</h2><p>Explore our courses.</p>"></iframe>
+<iframe title="Frame 3" srcdoc="<h2>Frame 3</h2><p>Join our community.</p>"></iframe>
+<hr>
+
+<h2 id="registration">Student Registration Form</h2>
+<form>
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    Gender:<br>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label><br><br>
+
+    <label for="department">Select Department:</label><br>
+    <select id="department" name="department">
+        <option>Information Technology</option>
+        <option>Computer Engineering</option>
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+    </select><br><br>
+
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="4" cols="35"></textarea><br><br>
+
+    <input type="checkbox" id="terms" name="terms">
+    <label for="terms">I agree to the terms and conditions.</label><br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+</form>
+
+<hr>
+<p class="center"><b>Thank You for Visiting Our Website!</b></p>
+
+</body>
+</html>
